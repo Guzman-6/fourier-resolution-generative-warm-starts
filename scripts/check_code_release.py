@@ -1,4 +1,4 @@
-"""Validate the code-only publication candidate without running physics."""
+"""Validate the code-only research repository without running physics."""
 
 from pathlib import Path
 import ast
