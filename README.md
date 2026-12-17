@@ -2,6 +2,8 @@
 
 Research code developed for an ETH Zurich Semester Project at IDEAL Lab.
 
+**Author:** Guzmán Miguel Brisso de Montiano Gómez de Hernando
+
 ## Overview
 
 This project investigates how the Fourier resolution of training
@@ -165,7 +167,7 @@ Course as implementation influences.
 The corresponding third-party licenses and attribution
 requirements must be respected.
 
-For identified external sources and preliminary attribution details, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+For identified external sources and source attributions and license notices, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Contributing
 

@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Beams2D global Fourier / CGAN / Diffusion | Selected historical summaries | Training and evaluation sources included | CGAN reduced end-to-end workflow passed with a newly trained checkpoint (job 24247482); earlier CGAN and Diffusion smoke tests passed; full campaigns not rerun |
 | Beams2D 4x4 graded patch | Historical dose, MMA and control CSVs | Historical execution sources recovered | Archived-data checks passed; complete physical intervention campaign not rerun |
-| Beams2D regional pilot | Related historical evidence | Regional scripts included | Runtime correspondence pending |
+| Beams2D regional pilot | Related historical evidence | Regional scripts included | Runtime correspondence not independently verified |
 | ThermoElastic2D structural | Historical 650 pairs and summaries | Selected intervention code included | Historical arithmetic checks and an isolated reduced physical smoke test passed |
 | ThermoElastic2D thermal corrected | Historical 228 rows, summaries and FD checks | Corrected campaign and optimizer sources recovered | Historical arithmetic checks and an isolated reduced physical smoke test passed; FD checks not rerun |
 | HeatConduction2D | Historical comparative CSVs | Physical evaluators adapted | Fourier preprocessing, reduced CGAN training and one-case physical smoke test passed in isolated tests |

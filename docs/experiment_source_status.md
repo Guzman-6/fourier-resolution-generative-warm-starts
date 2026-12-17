@@ -3,7 +3,7 @@
 ## Beams2D
 
 Selected convergence, diffusion, spectral-intervention and
-regional-analysis code has been staged.
+regional-analysis code is included.
 
 The regional 5-by-10 pilot must not be confused with the
 4-by-4 graded full-patch dose-response experiment.
@@ -12,21 +12,23 @@ The historical 4-by-4 execution sources have now been recovered.
 ## ThermoElastic2D structural
 
 Selected Fourier reference and volume-intervention
-implementations have been staged.
+implementations are included.
 
-These files are candidates for scientific reproducibility;
-their execution against the archived experiments remains
-to be validated.
+These files are provided for scientific traceability.
+Their execution against the archived experiments has not
+been independently validated.
 
 ## HeatConduction2D
 
 Selected diffusion evaluation and Fourier analysis code
-has been staged.
+is included.
 
-The original physical 120-iteration CGAN and diffusion
-production workflows contain embedded Python in Slurm
-launchers. Those production sources require a separate
-review and integration.
+Three portable physical production evaluators were
+extracted from the original 120-iteration Slurm launchers
+and are included in `src/pipeline/`. Their provenance and
+external input requirements are documented in
+`heatconduction2d_production.md`. Full physical reproduction
+of these campaigns has not been established.
 
 ## ThermoElastic2D thermal
 
@@ -38,7 +40,7 @@ presented as the corrected campaign reproducer.
 
 ## Validation scope
 
-This staging step checks source integrity, syntax and static
+The static repository validation checks source integrity, syntax and static
 internal module availability.
 
 It does not reproduce training, finite-element simulations,

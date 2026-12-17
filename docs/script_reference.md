@@ -1,7 +1,7 @@
 # Scientific script reference
 
 This document describes the intended role of every Python script
-included in the publication candidate.
+included in this repository.
 
 Descriptions are concise navigation aids, not independently
 verified guarantees of runtime behavior.
@@ -95,6 +95,7 @@ Several Diffusion training implementations acknowledge
 the [Hugging Face Diffusion Models Course]
 (https://huggingface.co/learn/diffusion-course/unit1/2).
 
-These acknowledgments do not establish that the current
-repository's licensing obligations have been fully reviewed.
-Relevant third-party notices must be checked before release.
+The upstream acknowledgments are retained. Third-party license
+texts and identified attribution requirements are documented in
+`../THIRD_PARTY_NOTICES.md`. The precise extent of direct reuse
+of all third-party material has not been independently established.

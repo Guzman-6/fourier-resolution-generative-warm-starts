@@ -19,6 +19,7 @@ The original corrected thermal 19-level and Beams2D
 4-by-4 graded patch-dose sources were subsequently recovered.
 See `experiments/historical_jobs/` for the exact copies.
 
-Additional optimization evaluators and causal
-experiment implementations require review before
-the repository can be considered complete.
+Selected optimization evaluators and causal experiment
+implementations are included for scientific traceability.
+Complete reproduction of the historical campaigns has
+not been established.

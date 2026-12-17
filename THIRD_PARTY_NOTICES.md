@@ -71,8 +71,10 @@ License: MIT.
 Some project CGAN training implementations explicitly
 acknowledge substantial influence from PyTorch-GAN.
 
-The exact directly incorporated material and associated
-notice-preservation requirements remain under review.
+The exact extent of direct code reuse has not been
+independently established. The original MIT license and
+source attribution are retained; applicable notice-preservation
+requirements continue to apply.
 
 Original license:
 https://github.com/eriklindernoren/PyTorch-GAN/blob/master/LICENSE
@@ -91,8 +93,8 @@ Several diffusion training scripts explicitly acknowledge
 the Hugging Face Diffusion Models Course.
 
 The extent of direct code reuse from this course, as
-distinct from code inherited through EngiOpt, remains
-to be confirmed.
+distinct from code inherited through EngiOpt, has not
+been independently established.
 
 Original license:
 https://github.com/huggingface/diffusion-models-class/blob/main/LICENSE
@@ -100,7 +102,7 @@ https://github.com/huggingface/diffusion-models-class/blob/main/LICENSE
 Local license copy:
 [Hugging Face Apache 2.0 license](docs/legal/HuggingFace_Diffusion_Course_Apache-2.0.txt)
 
-## License and attribution review
+## License and attribution requirements
 
 The overall research-code distribution is licensed
 under the GNU General Public License, version 3 (GPL-3.0).

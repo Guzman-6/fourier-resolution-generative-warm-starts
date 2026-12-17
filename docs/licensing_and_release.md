@@ -39,7 +39,7 @@ apply to adapted code and external dependencies.
 
 ## Scientific limitations
 
-This code-only candidate includes selected historical
+This code-only repository includes selected historical
 source code, but excludes archived numerical-result CSVs.
 
 Full reproduction of all original FEM/MMA campaigns

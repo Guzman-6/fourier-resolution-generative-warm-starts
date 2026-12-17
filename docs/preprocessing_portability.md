@@ -16,7 +16,7 @@ Euler path. The publication version changes
 only that path to the repository root.
 
 The unmodified historical source is retained in a private
-archive outside this code-only publication candidate.
+archive outside this code-only repository.
 Its original SHA-256 is recorded in
 `src/PREPROCESS_SOURCE_PROVENANCE.json` for traceability.
 The original source file is not distributed.
