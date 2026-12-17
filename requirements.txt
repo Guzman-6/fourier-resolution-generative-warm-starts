@@ -1,0 +1,17 @@
+# Reference versions from the original Euler environment.
+# This is not a fully locked environment.
+# PyTorch CUDA wheels may require a matching package index.
+# EnGiBench and EngiOpt availability must be verified.
+
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+torch==2.5.1
+diffusers==0.40.0
+datasets==4.0.0
+tyro==1.0.16
+tqdm==4.70.1
+wandb==0.30.0
+engibench @ git+https://github.com/IDEALLab/EngiBench.git@0a028c03d02b266cb4394968c386e45781f4605b
+engiopt @ git+https://github.com/IDEALLab/EngiOpt.git@7a98ba52107ccd42d91809f276a1bf7339c85898

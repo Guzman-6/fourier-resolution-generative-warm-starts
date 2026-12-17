@@ -1,0 +1,9 @@
+{
+  "files": [
+    {
+      "file": "beams_fixed_dose_shared_donor_v1.py",
+      "sha256": "1f6e8f5eecb3af050c83c181e556a20900db179d30fc9541e4e4af2af40370cc",
+      "original_location": "src/pipeline/beams_fixed_dose_shared_donor_v1.py"
+    }
+  ]
+}

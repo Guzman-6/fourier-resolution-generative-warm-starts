@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "file": "beams_sections_fullpatch_v1.py",
+      "sha256": "bdfd49eae802fce2b82b40a69cfbb9b421e41da664c8a5a638417d2a3e59e005",
+      "original_location": "scratch/jobs/beams_sections_fullpatch_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "beams_fullpatch_gradient_audit_v1.py",
+      "sha256": "4af9f60d87f0f2ed8d77f0c1fbebf53e1162452b4b7b9ba64927c650e4634a3f",
+      "original_location": "scratch/jobs/beams_fullpatch_gradient_audit_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "beams_fullpatch_dose_response_v1.py",
+      "sha256": "4f946fbf00cd29806065ac34ad45bb357b2c4247773ec6ee3d87cc8ea18d28e1",
+      "original_location": "scratch/jobs/beams_fullpatch_dose_response_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "beams_fullpatch_mma25_v1.py",
+      "sha256": "40c102838e6c4c556fb7113402cbb79e1a00cc276e047f7b1ef77b7c86c36cbe",
+      "original_location": "scratch/jobs/beams_fullpatch_mma25_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "beams_fullpatch_dose25_controls_v1.py",
+      "sha256": "41301f44fbafac44c1568bda44626c05721c9601241c4b3029f07421b6bca291",
+      "original_location": "scratch/jobs/beams_fullpatch_dose25_controls_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "beams_n25_n303_gradient_holdout_v1.py",
+      "sha256": "5bbd2788d54c1143439469f28f05f5dbdd28ccf6b2a10184112a10640017bedc",
+      "original_location": "scratch/jobs/beams_n25_n303_gradient_holdout_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "thermo_full_source_spectral19_corrected_v1.py",
+      "sha256": "199e1f72fdb30155a246f1459e3fb3d79ec76a0bf0ff8df5915c3989b96e60f9",
+      "original_location": "scratch/jobs/thermo_full_source_spectral19_corrected_v1.py",
+      "status": "byte-identical historical source"
+    },
+    {
+      "file": "thermo_thermal_contrast_direct_v1.py",
+      "sha256": "301074001128f733ae205f278614057332971b1269458c704f5b17dd044d2d0e",
+      "original_location": "scratch/jobs/thermo_thermal_contrast_direct_v1.py",
+      "status": "byte-identical historical source"
+    }
+  ]
+}

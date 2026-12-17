@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "file": "preprocess_thermoelastic2d.py",
+      "sha256": "2a32afa76fabbb088f2201cbeb0bacc472826e45db3d5137a80cac29b68257ff",
+      "original_sha256": "fdb5770a3900c78dc0119eb78acfcb70bf09fb2c66e920d0e9b74677ca38dc19",
+      "adapted": true
+    },
+    {
+      "file": "preprocess_heatconduction2d_val.py",
+      "sha256": "5d28988c67227c74970f805495bae754f65e4f6f75b5761ffeb35278e55c3904",
+      "original_sha256": "5d28988c67227c74970f805495bae754f65e4f6f75b5761ffeb35278e55c3904",
+      "adapted": false
+    }
+  ]
+}

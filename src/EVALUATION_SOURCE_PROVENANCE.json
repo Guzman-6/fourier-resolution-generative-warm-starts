@@ -1,0 +1,106 @@
+{
+  "files": [
+    {
+      "file": "src/pipeline/analyze_heatconduction2d_projected_19levels_v1.py",
+      "source": "src/pipeline/analyze_heatconduction2d_projected_19levels_v1.py",
+      "sha256": "90b7d1b597b27079b0cd01944234efb6d2225d4a13b0f445e69f721eab7d952b",
+      "original_sha256": "90b7d1b597b27079b0cd01944234efb6d2225d4a13b0f445e69f721eab7d952b"
+    },
+    {
+      "file": "src/pipeline/beams_fourier_region_compliance_v1.py",
+      "source": "src/pipeline/beams_fourier_region_compliance_v1.py",
+      "sha256": "821dd90a88b71606ba52298e389807276dcd6455e966dd1040c9cc3cd56f4225",
+      "original_sha256": "821dd90a88b71606ba52298e389807276dcd6455e966dd1040c9cc3cd56f4225"
+    },
+    {
+      "file": "src/pipeline/beams_fourier_region_local_fixed_v1.py",
+      "source": "review_sources/additional_candidates/src/pipeline/beams_fourier_region_local_fixed_v1.py",
+      "sha256": "6da18a858702a3426f6bbaf313c579956fb0d738e206058acfd67570e244b081",
+      "original_sha256": "6da18a858702a3426f6bbaf313c579956fb0d738e206058acfd67570e244b081"
+    },
+    {
+      "file": "src/pipeline/beams_spectral_intervention_v1.py",
+      "source": "src/pipeline/beams_spectral_intervention_v1.py",
+      "sha256": "91b722c46fe0bb47c97a1cfc335359addc8b803c6fa3246b1cb478545b41201e",
+      "original_sha256": "91b722c46fe0bb47c97a1cfc335359addc8b803c6fa3246b1cb478545b41201e"
+    },
+    {
+      "file": "src/pipeline/cgan_fourier_adapter.py",
+      "source": "src/pipeline/cgan_fourier_adapter.py",
+      "sha256": "f1170a4a44dfd8ed0aae8909d1bddf5310dc2cbba0cabcb1f838a92b0042715f",
+      "original_sha256": "f1170a4a44dfd8ed0aae8909d1bddf5310dc2cbba0cabcb1f838a92b0042715f"
+    },
+    {
+      "file": "src/pipeline/evaluate_beams2d_fourier_converged.py",
+      "source": "src/pipeline/evaluate_beams2d_fourier_converged.py",
+      "sha256": "db22d04364699d243bec3c86572625e98280891b1b5de8eeb2b7beb8f73f2455",
+      "original_sha256": "dab5faf10777a445834ad74921024c635d987dbc7636d64ebc24430858f777de"
+    },
+    {
+      "file": "src/pipeline/evaluate_beams2d_fourier_diffusion_single.py",
+      "source": "src/pipeline/evaluate_beams2d_fourier_diffusion_single.py",
+      "sha256": "90d78fc677f96572a9f24f666f8fabb804cb0e0d7bd0c761deb6c77810a3ef7c",
+      "original_sha256": "eb793aa4870d09684e6913b033e766a196028d57b254b0ba43d4589524b9bc7b"
+    },
+    {
+      "file": "src/pipeline/evaluate_heatconduction2d_diffusion_fourier_sweep.py",
+      "source": "src/pipeline/evaluate_heatconduction2d_diffusion_fourier_sweep.py",
+      "sha256": "2b28b7561bf4eac6e9a495ca52e5655abd4edf938f46ce8972eca124a5eba621",
+      "original_sha256": "2b28b7561bf4eac6e9a495ca52e5655abd4edf938f46ce8972eca124a5eba621"
+    },
+    {
+      "file": "src/pipeline/evaluate_heatconduction2d_validation.py",
+      "source": "src/pipeline/evaluate_heatconduction2d_validation.py",
+      "sha256": "09efd5b609f8b34ba27e1c2c3dc52b782eb92dafa373914557a1402b430b45fb",
+      "original_sha256": "09efd5b609f8b34ba27e1c2c3dc52b782eb92dafa373914557a1402b430b45fb"
+    },
+    {
+      "file": "src/pipeline/evaluate_thermoelastic2d_by_weight_extended_projected.py",
+      "source": "src/pipeline/evaluate_thermoelastic2d_by_weight_extended_projected.py",
+      "sha256": "2b9a94a98da9128179d89982568246486bfb9ddbe7ad41ff631485036c1d2c6e",
+      "original_sha256": "8e7fbe3662183ac0c56ed3dce1c865188dfaf1b55982a0b58633e4f3755c897d"
+    },
+    {
+      "file": "src/pipeline/evaluate_thermoelastic2d_fourier_diffusion_spatial_single.py",
+      "source": "src/pipeline/evaluate_thermoelastic2d_fourier_diffusion_spatial_single.py",
+      "sha256": "41b288cab307ae4bf0f943bbe19bd66cec8bc582450356e8a07c68725dbae73e",
+      "original_sha256": "6b70df9094107b567240b663f6737c12655585340dd1ff2365713f63e15b2712"
+    },
+    {
+      "file": "src/pipeline/structural_force_swap_v1.py",
+      "source": "src/pipeline/structural_force_swap_v1.py",
+      "sha256": "6a9f7ff8646698441e555c767fb7e07dcbb7c5e03414295e1a066822a70b6af0",
+      "original_sha256": "6a9f7ff8646698441e555c767fb7e07dcbb7c5e03414295e1a066822a70b6af0"
+    },
+    {
+      "file": "src/pipeline/structural_fourier_reference_sensitivity_v1.py",
+      "source": "src/pipeline/structural_fourier_reference_sensitivity_v1.py",
+      "sha256": "1f29fcd15c5c180204e2eeec49e4a67fdcada824c01c7342b6531fc6d5b2b003",
+      "original_sha256": "1f29fcd15c5c180204e2eeec49e4a67fdcada824c01c7342b6531fc6d5b2b003"
+    },
+    {
+      "file": "src/pipeline/structural_generalization_mma_v1.py",
+      "source": "review_sources/additional_candidates/src/pipeline/structural_generalization_mma_v1.py",
+      "sha256": "73849232a14780f0998b5c7aacc0204a1a0cd01042b1c22bd3d2fd5dc11382a1",
+      "original_sha256": "73849232a14780f0998b5c7aacc0204a1a0cd01042b1c22bd3d2fd5dc11382a1"
+    },
+    {
+      "file": "src/pipeline/structural_volume_causal_pilot_v1.py",
+      "source": "src/pipeline/structural_volume_causal_pilot_v1.py",
+      "sha256": "403aac0e5ad15bbd865dc380035c82de815cb2da5061712059513da225eee946",
+      "original_sha256": "403aac0e5ad15bbd865dc380035c82de815cb2da5061712059513da225eee946"
+    },
+    {
+      "file": "src/pipeline/structural_volume_factorial_v1.py",
+      "source": "review_sources/additional_candidates/src/pipeline/structural_volume_factorial_v1.py",
+      "sha256": "be955ddf15ed5286a01f85508df3c817b6806c5dd714ea1e39f6f924440b81b0",
+      "original_sha256": "be955ddf15ed5286a01f85508df3c817b6806c5dd714ea1e39f6f924440b81b0"
+    },
+    {
+      "file": "src/pipeline/train_cgan_heatconduction2d_film.py",
+      "source": "src/pipeline/train_cgan_heatconduction2d_film.py",
+      "sha256": "9ebd86c6334df4d942e621514f786b4b2b4a9b3805ec7274bffa70e565f5dd6e",
+      "original_sha256": "9ebd86c6334df4d942e621514f786b4b2b4a9b3805ec7274bffa70e565f5dd6e"
+    }
+  ]
+}

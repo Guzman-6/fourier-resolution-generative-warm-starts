@@ -1,0 +1,40 @@
+{
+  "files": [
+    {
+      "file": "heat2d_physical_cgan_production_120iter_v1.py",
+      "source": "review_sources/heatconduction2d/heat2d_physical_cgan_production_120iter_v1.py",
+      "historical_sha256": "ac85a4ba4157535ac46a15883b9d2b692e5abd380bea3c42c6459a7f68559d8d",
+      "portable_sha256": "f5a512b21c3e156bf0de7b7ce7c8593f406f27306baa0890398d14d9d46acd6e",
+      "changes": [
+        "Project root configurable via SEMESTER_PROJECT_ROOT",
+        "Container image configurable via SEMESTER_HEAT_CONTAINER_IMAGE"
+      ],
+      "scientific_algorithm_changed": false,
+      "runtime_validated": false
+    },
+    {
+      "file": "heat2d_physical_diffusion_production_120iter_v1.py",
+      "source": "review_sources/heatconduction2d/heat2d_physical_diffusion_production_120iter_v1.py",
+      "historical_sha256": "4fdf521708d3280a30242a4935a2023016c8b63aa394dc091f8a325c4c93f648",
+      "portable_sha256": "d16cdfd033042d99d1feb6913eeabe119a06efe6bb5f1d3746aeaec05b432830",
+      "changes": [
+        "Project root configurable via SEMESTER_PROJECT_ROOT",
+        "Container image configurable via SEMESTER_HEAT_CONTAINER_IMAGE"
+      ],
+      "scientific_algorithm_changed": false,
+      "runtime_validated": false
+    },
+    {
+      "file": "heat2d_physical_diffusion_multiseed_120iter_v1.py",
+      "source": "review_sources/heatconduction2d/heat2d_physical_diffusion_multiseed_120iter_v1.py",
+      "historical_sha256": "79b702e26f230f09a9ee3c868662a12bf8ba46afe141c6db7b73db8fb3d52077",
+      "portable_sha256": "4388d0dd1a6a521b0a77c6e1ca07f60b58e9075820ebc4663ce31a478c73babe",
+      "changes": [
+        "Project root configurable via SEMESTER_PROJECT_ROOT",
+        "Container image configurable via SEMESTER_HEAT_CONTAINER_IMAGE"
+      ],
+      "scientific_algorithm_changed": false,
+      "runtime_validated": false
+    }
+  ]
+}

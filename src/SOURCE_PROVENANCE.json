@@ -1,0 +1,118 @@
+{
+  "files": [
+    {
+      "file": "src/core/fourier_utils.py",
+      "copied_from": "src/core/fourier_utils.py",
+      "sha256": "bf7d609a9ee3852688824fd1a02e3db49cdff2dc869bda3b46cc1fdaa5f44abd",
+      "original_sha256": "bf7d609a9ee3852688824fd1a02e3db49cdff2dc869bda3b46cc1fdaa5f44abd",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/core/project_paths.py",
+      "copied_from": "src/core/project_paths.py",
+      "sha256": "148997dc9e6edb8413e4102a61c546a4d47e6122a2b248f995dad994ecfb1099",
+      "original_sha256": null,
+      "changed_from_original": false
+    },
+    {
+      "file": "src/core/volume_projection.py",
+      "copied_from": "src/core/volume_projection.py",
+      "sha256": "6c6d377c73cb7358ca1ddaa47b874625a108ca7a98251ef9ce837546d4d1cefe",
+      "original_sha256": "6c6d377c73cb7358ca1ddaa47b874625a108ca7a98251ef9ce837546d4d1cefe",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/pipeline/preprocess_beams2d.py",
+      "copied_from": "src/pipeline/preprocess_beams2d.py",
+      "sha256": "6d16fb22fe7e3a95535a88bbb1a89aff7af156ed9499a8735f3c245bf555f271",
+      "original_sha256": "6d16fb22fe7e3a95535a88bbb1a89aff7af156ed9499a8735f3c245bf555f271",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/pipeline/preprocess_heatconduction2d.py",
+      "copied_from": "review_sources/additional_candidates/src/pipeline/preprocess_heatconduction2d.py",
+      "sha256": "74826a01d39503587e29b57c8636f3e6dc28353c91b4af8e3071839f1c209175",
+      "original_sha256": "74826a01d39503587e29b57c8636f3e6dc28353c91b4af8e3071839f1c209175",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/pipeline/train_cgan_beams2d_fourier.py",
+      "copied_from": "src/pipeline/train_cgan_beams2d_fourier.py",
+      "sha256": "8c1dee8d50c10be1b2e5c1d695a548698915b52b953b6386ffce09d74838d585",
+      "original_sha256": "17143978781b979d910b9eae53592714154ca959248794d533d249afe3da1714",
+      "changed_from_original": true,
+      "pre_license_notice_sha256": "f7fa6a0bf640f316ea7883240bfb8cc8ead93ae13550e917a3d12b1db50c8113",
+      "release_modification": {
+        "date": "2026-12-16",
+        "description": "Added license and attribution comments only.",
+        "python_ast_unchanged": true
+      }
+    },
+    {
+      "file": "src/pipeline/train_cgan_heatconduction2d_fourier.py",
+      "copied_from": "src/pipeline/train_cgan_heatconduction2d_fourier.py",
+      "sha256": "8c574fa41d32ac95949a0ef75252957517e1c99becf1c2859f551115013e088a",
+      "original_sha256": "8c574fa41d32ac95949a0ef75252957517e1c99becf1c2859f551115013e088a",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/pipeline/train_cgan_thermoelastic2d_fourier_spatial_weight.py",
+      "copied_from": "src/pipeline/train_cgan_thermoelastic2d_fourier_spatial_weight.py",
+      "sha256": "46c2b18cf2b244fb90da95f600726cb413bb7b109bd62ec7e27b60ebbfdc4c4f",
+      "original_sha256": "2351a0d3d03aef8c084e9986342ec0cebd1b9ef5ecdf95087076bcb1fa8c4379",
+      "changed_from_original": true,
+      "pre_license_notice_sha256": "0eb988d276bbfa7c0149e51d96087f24222b8faa1611fdde4840e0ec5b367972",
+      "release_modification": {
+        "date": "2026-12-16",
+        "description": "Added license and attribution comments only.",
+        "python_ast_unchanged": true
+      }
+    },
+    {
+      "file": "src/pipeline/train_diffusion_beams2d_fourier.py",
+      "copied_from": "src/pipeline/train_diffusion_beams2d_fourier.py",
+      "sha256": "d54179340d202ac70d42b22e719219990cf39ef51a4009ea9afd539a114766a8",
+      "original_sha256": "d4f864b340c91b3a653b3d09634135e73a0799fa809ce00291e50049863a7c0f",
+      "changed_from_original": true,
+      "pre_license_notice_sha256": "eaa4420d399b462105538228463eca0cddf1b71027b99f189c8d4293e81cd88c",
+      "release_modification": {
+        "date": "2026-12-16",
+        "description": "Added license and attribution comments only.",
+        "python_ast_unchanged": true
+      }
+    },
+    {
+      "file": "src/pipeline/train_diffusion_heatconduction2d_fourier.py",
+      "copied_from": "src/pipeline/train_diffusion_heatconduction2d_fourier.py",
+      "sha256": "ef7381f8e7283186038073cdec6857bc7f491c39cc9ea59cae1ec9b8d9cf7b88",
+      "original_sha256": "ef7381f8e7283186038073cdec6857bc7f491c39cc9ea59cae1ec9b8d9cf7b88",
+      "changed_from_original": false
+    },
+    {
+      "file": "src/pipeline/train_diffusion_thermoelastic2d_fourier_spatial.py",
+      "copied_from": "src/pipeline/train_diffusion_thermoelastic2d_fourier_spatial.py",
+      "sha256": "fd35280573bdb215629b56fc9a30afc3778c801cc6616bd73b64932afb29264b",
+      "original_sha256": "ca6282bf37e00d305978bda26db4e5feb2ae094b2b5bffcaf13d6378e6d21912",
+      "changed_from_original": true,
+      "pre_license_notice_sha256": "8ed19f098c641805bdceb598e54fa3f4046e4a7fab722af7f7b1faa9ae309209",
+      "release_modification": {
+        "date": "2026-12-16",
+        "description": "Added license and attribution comments only.",
+        "python_ast_unchanged": true
+      }
+    },
+    {
+      "file": "src/pipeline/train_diffusion_thermoelastic2d_fourier_spatial_weight.py",
+      "copied_from": "src/pipeline/train_diffusion_thermoelastic2d_fourier_spatial_weight.py",
+      "sha256": "7c96fae8359f4eef3f0fbdc5fee5d1dea4461c139eaa8c826bc75bcaeba0ae80",
+      "original_sha256": "ee7559e3977724244e26293b25b110f8b36314475d5bfc3ce384a8b36863e69f",
+      "changed_from_original": true,
+      "pre_license_notice_sha256": "db8ad194b629cc929394f06979e4fb8ccbf9532c593c534bd8669c616df8ee1e",
+      "release_modification": {
+        "date": "2026-12-16",
+        "description": "Added license and attribution comments only.",
+        "python_ast_unchanged": true
+      }
+    }
+  ]
+}
